@@ -1,0 +1,7 @@
+{
+    "index_type": "FlatL2",
+    "dimension": 384,
+    "model": "nomic-embed-text",
+    "source": "contents.json",
+    "created_at": "2025-08-27"
+}
